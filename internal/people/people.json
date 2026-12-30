@@ -154,6 +154,12 @@
     "fields": {"address": "Rose Cottage, Church Lane"}
   },
   {
+    "id": "slash-address", "who": "Someone in sector G-10/2, Islamabad",
+    "assumption": "Addresses contain only letters, digits and commas",
+    "fix": "Allow slashes and other punctuation in addresses.",
+    "fields": {"address": "House 14, Street 9, G-10/2"}
+  },
+  {
     "id": "foreign-phone", "who": "Someone with a Sri Lankan mobile",
     "assumption": "Phone numbers have ten digits",
     "fix": "Accept anything from 4 to 15 digits, with a leading plus.",
@@ -188,5 +194,17 @@
     "assumption": "Domains end in two, three or four letters",
     "fix": "Do not limit the length of the last part of an address.",
     "fields": {"email": "studio.{n}@example.photography"}
+  },
+  {
+    "id": "apostrophe-email", "who": "Someone with an apostrophe in their email",
+    "assumption": "Email addresses have no apostrophes",
+    "fix": "Check for an @ and send a confirmation.",
+    "fields": {"email": "nora.o'brien.{n}@example.com"}
+  },
+  {
+    "id": "subdomain-email", "who": "Someone whose university email has a multi-part domain",
+    "assumption": "Email domains have only one dot",
+    "fix": "Allow any number of parts in the domain.",
+    "fields": {"email": "anna.{n}@mail.campus.example.com"}
   }
 ]

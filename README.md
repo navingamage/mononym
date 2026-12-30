@@ -10,7 +10,7 @@ gets "please enter a valid name". Someone aged 104 finds the year list stops at
 1930. Nobody on the team sees any of this, because everyone on the team can
 fill the form in.
 
-`mononym` fills in your form in a real browser as 31 invented people and
+`mononym` fills in your form in a real browser as 34 invented people and
 reports what happened to each of them.
 
 ```
@@ -37,7 +37,7 @@ Let in under the wrong details
     → Allow apostrophes. Injection is prevented by parameterised queries, not by
       refusing punctuation.
 
-  Of 30 people, 20 were turned away and 6 were let in under the wrong details.
+  Of 33 people, 21 were turned away and 6 were let in under the wrong details.
 ```
 
 `--html report.html` writes the same thing with a picture of what each person was

@@ -44,7 +44,8 @@ func TestStrictForm(t *testing.T) {
 		"full-stop": Accepted, "no-postcode": Refused, "letters-postcode": Refused, "no-house-number": Refused,
 		"devanagari": Refused, "turkish": Refused, "po-box": Accepted,
 		"foreign-phone": Refused, "no-phone": Refused, "very-old": Refused, "leap-day": Accepted,
-		"plus-email": Refused, "long-domain": Refused,
+		"plus-email": Refused, "long-domain": Refused, "slash-address": Accepted,
+		"apostrophe-email": Refused, "subdomain-email": Accepted,
 	}
 	for _, x := range r.Results {
 		if x.Verdict != want[x.Person.ID] {
